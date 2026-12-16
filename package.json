@@ -1,0 +1,44 @@
+{
+  "name": "@gwyneorge/mock-shell",
+  "version": "0.1.0",
+  "description": "Retro CRT interactive terminal shell component for Vue 3",
+  "type": "module",
+  "license": "MIT",
+  "author": "George Thomidis <georgethomidis@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gwyneorge/terminus.git",
+    "directory": "packages/mock-shell"
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "terminal",
+    "shell",
+    "crt",
+    "retro",
+    "component"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "main": "./dist/mock-shell.cjs",
+  "module": "./dist/mock-shell.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/mock-shell.js",
+      "require": "./dist/mock-shell.cjs"
+    },
+    "./style.css": "./dist/mock-shell.css"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "scripts": {
+    "build": "vp build && vue-tsc -p tsconfig.json --emitDeclarationOnly",
+    "type-check": "vue-tsc -p tsconfig.json --noEmit"
+  }
+}

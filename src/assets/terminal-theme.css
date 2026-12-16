@@ -1,0 +1,95 @@
+/* Shared palette for the app chrome and the terminal.
+   Both the sidebar and TerminalShell read these custom properties. */
+
+:root {
+  --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "Cascadia Code",
+    Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+.theme-ice {
+  --bg: #060a11;
+  --panel: #0a1019;
+  --panel-2: #0e1724;
+  --line: rgba(116, 168, 205, 0.16);
+  --text: #d8e8f5;
+  --dim: #7e99af;
+  --faint: #43596d;
+  --accent: #3ab8db;
+  --accent-2: #7effc4;
+  --success: #7effc4;
+  --warn: #ffcf6b;
+  --danger: #ff8b98;
+  --glow: rgba(58, 184, 219, 0.3);
+  --scan: rgba(0, 0, 0, 0.22);
+  --shade: rgba(0, 0, 0, 0.65);
+  --selection: rgba(58, 184, 219, 0.28);
+  --bg-color: var(--panel-2);
+  --font-color: var(--text);
+  color-scheme: dark;
+}
+
+.theme-phosphor {
+  --bg: #030c07;
+  --panel: #05140c;
+  --panel-2: #071c11;
+  --line: rgba(86, 226, 150, 0.15);
+  --text: #c6ffd9;
+  --dim: #66a982;
+  --faint: #356b4d;
+  --accent: #3dff9e;
+  --accent-2: #c4ff8a;
+  --success: #3dff9e;
+  --warn: #e8ff7a;
+  --danger: #ff7f92;
+  --glow: rgba(61, 255, 158, 0.28);
+  --scan: rgba(0, 10, 4, 0.3);
+  --shade: rgba(0, 0, 0, 0.7);
+  --selection: rgba(61, 255, 158, 0.25);
+  --bg-color: var(--panel-2);
+  --font-color: var(--text);
+  color-scheme: dark;
+}
+
+.theme-amber {
+  --bg: #0f0902;
+  --panel: #171006;
+  --panel-2: #20160a;
+  --line: rgba(255, 190, 110, 0.17);
+  --text: #ffe5b4;
+  --dim: #a8885b;
+  --faint: #624a29;
+  --accent: #ffb45c;
+  --accent-2: #ffd98a;
+  --success: #ffe08a;
+  --warn: #ff8f5a;
+  --danger: #ff7d7d;
+  --glow: rgba(255, 180, 92, 0.3);
+  --scan: rgba(15, 5, 0, 0.26);
+  --shade: rgba(0, 0, 0, 0.66);
+  --selection: rgba(255, 180, 92, 0.25);
+  --bg-color: var(--panel-2);
+  --font-color: var(--text);
+  color-scheme: dark;
+}
+
+.theme-paper {
+  --bg: #f1ede1;
+  --panel: #faf7ee;
+  --panel-2: #f5f0e3;
+  --line: rgba(60, 55, 45, 0.18);
+  --text: #2b293e;
+  --dim: #6d685c;
+  --faint: #b2ab9b;
+  --accent: #0e7c99;
+  --accent-2: #2f855a;
+  --success: #2f855a;
+  --warn: #9a6100;
+  --danger: #bd334b;
+  --glow: rgba(14, 124, 153, 0.18);
+  --scan: rgba(70, 60, 40, 0.08);
+  --shade: rgba(70, 60, 40, 0.12);
+  --selection: rgba(14, 124, 153, 0.18);
+  --bg-color: var(--panel-2);
+  --font-color: var(--text);
+  color-scheme: light;
+}
